@@ -9,7 +9,7 @@ This section shows the complete glove circuitry.
 * 4 Flex Sensors
 
 ### Complete Schematic
-In progress 
+![FinalSchematic](https://github.com/Kaixinwang99/The-Gaming-Gauntlet/blob/main/images/Final%20Schematic.svg)
 
 > # PCBs
 The 2 PCBs were designed as electronic designs on Fusion 360. One is placed on the dorsal surface of the hand and behave as a bridge between flex sensors, gyroscope, and ADC and the second PCB containing the RaspberryPi zero designed to be place on the forearm.
