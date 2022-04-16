@@ -1,1 +1,1 @@
-The demo videos go here.
+[![Mario Kart](https://img.youtube.com/vi/-E96jueam-I/0.jpg)](https://www.youtube.com/watch?v=-E96jueam-I)
