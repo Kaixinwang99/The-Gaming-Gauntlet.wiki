@@ -1,0 +1,1 @@
+![Contributors](https://github.com/Kaixinwang99/The-Gaming-Gauntlet/blob/main/images/TheTeam.svg)
