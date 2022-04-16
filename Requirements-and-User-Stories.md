@@ -8,4 +8,10 @@ The following is a list of User requirements for the gaming Gauntlet.
  
 
 > # User Stories
-In progress...
+## User Story 1: Play a game using the Gaming Gauntlet
+
+As a NES game player in a PC emulator, I want to use the gaming glove  to provide commands to the game instead of using the PC keyboard so that I can play in a more comfortable and interactive way.
+
+## User Story 2: Changing the controller settings
+
+As a NES game player in a PC emulator, I want to change the current controller settings into another Gaming Gauntlet gesture commands.
