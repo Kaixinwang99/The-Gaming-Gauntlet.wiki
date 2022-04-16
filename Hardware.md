@@ -25,3 +25,6 @@ The first and second PCB schematic and routing are presented below.
 > # 3D printed component
 Designed in Fusion 360. The case supports the placement of the Raspberry Pi PCB and also the connection to velcro straps that allow this case to be attached to the forearm.
 ![ForearmBand](https://github.com/Kaixinwang99/The-Gaming-Gauntlet/blob/main/images/Armband%20v2.png)
+
+> # Expenses
+In progress
